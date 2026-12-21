@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MC Carter General Contractor | Vancouver, BC</title>
 <meta name="description" content="General contractor in Vancouver, BC. New construction, additions and renovations for homes and buildings, run by one team from first visit to final inspection.">
-<meta name="claude:search" content="A one-page website for MC Carter General Contractor in Vancouver, BC. It covers new construction, commercial spaces, concrete and framing, additions and renovations, with recent projects, a five-step process, service areas and contact details. Clean, modern contractor landing page with a deep fir green and yellow palette and a drawn floor plan in the hero.">
+<meta name="claude:search" content="A one-page website for MC Carter General Contractor in Vancouver, BC. It covers new construction, concrete and framing, additions and renovations for houses, townhouses, schools and hotels, with photos of the types of work, a five-step process, service areas and contact details. Clean, modern contractor landing page with a deep fir green and yellow palette and a drawn floor plan in the hero.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -25,8 +25,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Gro
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
-h1{font-size:clamp(40px,6vw,64px)}
-h2{font-size:clamp(32px,4.4vw,52px)}
+h1{font-size:clamp(32px,3.7vw,46px);line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(28px,3.2vw,40px)}
 h3{font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
 p{margin:0}
 .wrap{max-width:1240px;margin:0 auto}
@@ -52,10 +52,10 @@ nav .m{display:none}@media(max-width:520px){header .btn{display:none}nav .m{disp
 @media(max-width:900px){.bar{flex-wrap:wrap;gap:0 12px;padding-block:8px}nav{order:3;width:100%;margin:0 -12px}header .btn{margin-left:auto}}
 
 /* hero */
-.hero{background:var(--fir);color:var(--on)}
+.hero{background:var(--fir);color:var(--on);padding-block:clamp(40px,5vw,72px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero .kicker{color:var(--sun)}
-.hero .lead{color:#c7d3cd}
+.hero .lead{color:#c7d3cd;max-width:48ch}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hero .ghost{color:var(--on)}
 .facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:15px;color:#c7d3cd}
@@ -83,17 +83,12 @@ nav .m{display:none}@media(max-width:520px){header .btn{display:none}nav .m{disp
 .era p{color:var(--mute);margin-top:10px;font-size:16px}
 
 /* projects */
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:48px}
-.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ph{position:relative;border-radius:14px;overflow:hidden;background:
- linear-gradient(135deg,color-mix(in srgb,var(--fir) 14%,var(--bg)),color-mix(in srgb,var(--fir) 28%,var(--bg)));
- display:grid;place-items:center;color:var(--mute);aspect-ratio:4/3;margin:0}
-.ph.big{grid-column:1/-1;aspect-ratio:16/11}
-.ph img{width:100%;height:100%;object-fit:cover}
-.ph span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:600;text-align:center;padding:8px}
-.proj h3{margin-top:18px}
+.proj{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 24px;margin-top:48px}
+.proj img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:14px;background:var(--line)}
+.proj h3{margin-top:16px}
 .proj p{color:var(--mute);font-size:16px;margin-top:6px}
-.note{font-size:14px;color:var(--mute);margin-top:28px}
+@media(max-width:1000px){.proj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.proj{grid-template-columns:minmax(0,1fr);gap:28px}}
 
 /* process */
 .process{background:var(--fir);color:var(--on)}
@@ -109,7 +104,6 @@ nav .m{display:none}@media(max-width:520px){header .btn{display:none}nav .m{disp
 .areas .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);align-items:start}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips span{padding:12px 18px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-weight:600;font-size:16px}
-.chips span.out{background:transparent;border-style:dashed}
 @media(max-width:860px){.areas .wrap{grid-template-columns:minmax(0,1fr)}}
 
 /* contact */
@@ -137,7 +131,7 @@ footer b{color:var(--on)}
    MC Carter General Contractor
   </a>
   <nav aria-label="Main">
-   <a href="#services">Services</a><a href="#local">Local knowledge</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#areas">Areas</a><a class="m" href="#contact">Contact</a>
+   <a href="#services">Services</a><a href="#local">Local knowledge</a><a href="#projects">Types of work</a><a href="#process">Process</a><a href="#areas">Areas</a><a class="m" href="#contact">Contact</a>
   </nav>
   <a class="btn sun" href="#contact">Call or email us</a>
  </div>
@@ -239,10 +233,10 @@ footer b{color:var(--on)}
 
 <section class="band" id="projects">
  <div class="wrap">
-  <p class="kicker">Projects</p>
-  <h2>Recent work</h2>
+  <p class="kicker">Types of work</p>
+  <h2>Houses, townhouses, schools and hotels</h2>
+  <p class="lead">We renovate where people live, learn and stay, from bare framing to the finished room.</p>
   <div class="proj" id="proj"></div>
-  <p class="note">Photo spaces are placeholders until your project photos are added.</p>
  </div>
 </section>
 
@@ -259,7 +253,7 @@ footer b{color:var(--on)}
   <div>
    <p class="kicker">Areas</p>
    <h2>Where we work</h2>
-   <p class="lead">Across the City of Vancouver and the neighbouring municipalities. If your street is not listed, ask.</p>
+   <p class="lead">Across Metro Vancouver, from West Vancouver to Maple Ridge. If your city is not listed, ask.</p>
   </div>
   <div class="chips" id="chips"></div>
  </div>
@@ -270,7 +264,7 @@ footer b{color:var(--on)}
   <div>
    <p class="kicker" style="color:#3c3a2a">Contact</p>
    <h2>Call or email us</h2>
-   <p class="lead">Tell us about your project and your neighbourhood. We will set up a walkthrough.</p>
+   <p class="lead">Tell us about your project and which city it is in. We will set up a walkthrough.</p>
   </div>
   <div class="card">
    <div><small>Call</small><a href="tel:+16044408679">604-440-8679</a></div>
@@ -300,7 +294,7 @@ const icon = {
 };
 const svc = [
  ['home','New construction','New homes and buildings from the ground up, with one team coordinating design, permits, trades and inspections.',['Site prep','Permits','Trades','Inspections']],
- ['shop','Commercial spaces','Building out and updating shops, offices and other commercial units, planned around access and opening dates.',['Build-outs','Partitions','Finishes','Accessibility']],
+ ['shop','Schools, hotels and commercial','Renovating schools, hotels and other commercial buildings, planned around access and opening dates.',['Build-outs','Partitions','Finishes','Accessibility']],
  ['frame','Concrete and framing','Foundations, slabs, walls and structural framing, for a new build or as part of a larger renovation.',['Foundations','Slabs','Framing','Beams']],
  ['kitchen','Kitchens','Layout changes, new cabinetry, counters and lighting, with plumbing and electrical moved properly instead of worked around.',['Cabinets','Counters','Lighting','Plumbing moves']],
  ['bath','Bathrooms','Full rebuilds and refreshes, with waterproofing and ventilation done as carefully as the tile you will see.',['Waterproofing','Fans','Tile','Vanities']],
@@ -319,28 +313,30 @@ const era = [
 ];
 document.getElementById('era').innerHTML = era.map(([a,t,d]) => `<div><small>${a}</small><h3>${t}</h3><p>${d}</p></div>`).join('');
 
-const cam = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
-const ph = (cls, label) => `<figure class="ph ${cls}"><span>${cam}${label}</span></figure>`;
 const proj = [
- ['Tile and flooring','Large-format floor tile, stair edges and wall tile.'],
- ['Decks','New deck framing, decking and stairs.'],
- ['Basement renovation','Framing, insulation and drywall, from bare studs to finish.']
+ ['1591474200742-8e512e6f98f8','Houses','Whole-home renovations, additions and new construction.','Modern two-storey house with large corner windows'],
+ ['1577593980495-6e7f66a54ee6','Townhouses','Updates to single units or a full row, inside and out.','Row of townhouses with bay windows'],
+ ['1740635341299-3b8e3490f546','Schools','Classrooms, hallways and washrooms, scheduled around the school calendar.','Bright classroom with desks and a green chalkboard'],
+ ['1621293954908-907159247fc8','Hotels','Lobbies, guest rooms and shared spaces, phased around your guests.','Hotel lobby with wood slat walls and lounge seating'],
+ ['1656733911001-16912b79d2bf','Framing and basements','Framing, insulation and drywall, from bare studs to finish.','Interior of a house at the wood framing stage'],
+ ['1629079448062-78cb01434ef6','Kitchens','Cabinets, counters, lighting and backsplash tile.','White kitchen with stone counters and a tiled backsplash'],
+ ['1564540579594-0930edb6de43','Tile and bathrooms','Floor tile, wall tile, showers and vanities.','Bathroom with marble-look walls and black hexagon floor tile'],
+ ['1656646549633-80ad4bd2ab40','Decks','New deck framing, decking, railings and stairs.','Large wood deck with stairs and railings behind a house']
 ];
-document.getElementById('proj').innerHTML = proj.map(([t,d]) =>
- `<article><div class="shots">${ph('big',t+' photo')}${ph('','Detail photo')}${ph('','Detail photo')}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
+document.getElementById('proj').innerHTML = proj.map(([f,t,d,alt]) =>
+ `<article><img src="https://images.unsplash.com/photo-${f}?w=960&amp;h=720&amp;fit=crop&amp;fm=jpg&amp;q=72" width="960" height="720" loading="lazy" alt="${alt}"><h3>${t}</h3><p>${d}</p></article>`).join('');
 
 const steps = [
  ['Walkthrough','We look at the site or building, ask what you need and check the existing conditions.'],
  ['Quote and plan','A written scope and price, with drawings where the work needs them.'],
- ['Permits','We prepare and submit applications to the City of Vancouver or your municipality where the work requires them.'],
+ ['Permits','We prepare and submit applications to your city where the work requires them.'],
  ['Build','One site lead, a shared schedule and photos of the work before it is closed up.'],
  ['Handover','Inspections are booked and passed, then we walk the finished work with you and list anything left.']
 ];
 document.getElementById('steps').innerHTML = steps.map(([t,d]) => `<li><h3>${t}</h3><p>${d}</p></li>`).join('');
 
-const city = ['Kitsilano','Mount Pleasant','Commercial Drive','Dunbar','Kerrisdale','Point Grey','Fairview','Hastings-Sunrise','Riley Park','Strathcona','Marpole','Kensington-Cedar Cottage'];
-const near = ['North Vancouver','Burnaby'];
-document.getElementById('chips').innerHTML = city.map(n=>`<span>${n}</span>`).join('') + near.map(n=>`<span class="out">${n}</span>`).join('');
+const city = ['Vancouver','North Vancouver','West Vancouver','Burnaby','New Westminster','Richmond','Delta','Surrey','White Rock','Langley','Coquitlam','Port Coquitlam','Port Moody','Pitt Meadows','Maple Ridge'];
+document.getElementById('chips').innerHTML = city.map(n=>`<span>${n}</span>`).join('');
 }
 </script>
 </body>
