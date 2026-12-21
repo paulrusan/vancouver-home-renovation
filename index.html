@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home renovation Vancouver BC</title>
+<meta name="claude:search" content="A one-page website for a home renovation contractor in Vancouver, BC. It covers kitchens, bathrooms, basement suites, character homes, additions and exterior work, with recent projects, a five-step process, service areas and contact details. Clean, modern contractor landing page with a deep fir green and yellow palette and a drawn floor plan in the hero.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f5f4f0,#0f1d19);
+--panel:light-dark(#ffffff,#152722);
+--ink:light-dark(#14241f,#eef1ec);
+--mute:light-dark(#4d5b56,#a9b6b0);
+--line:light-dark(#d9dbd4,#2a3d37);
+--fir:#15302a;--fir2:#1c3d35;--sun:#f2c94c;--on:#eef3ef}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6vw,64px)}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:21px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.kicker{font-size:15px;font-weight:600;color:var(--mute);margin-bottom:14px}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:60ch;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.sun{background:var(--sun);color:#14241f}
+.btn.ghost{border:1.5px solid currentColor}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--fir) 94%,transparent);backdrop-filter:blur(8px);color:var(--on)}
+.bar{display:flex;align-items:center;gap:24px;min-height:68px;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;font-size:18px;white-space:nowrap}
+.logo svg{flex:none}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px;opacity:.85}
+nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
+header .btn{min-height:42px;padding:0 18px;font-size:15px}
+nav .m{display:none}@media(max-width:520px){header .btn{display:none}nav .m{display:block}}
+@media(max-width:900px){.bar{flex-wrap:wrap;gap:0 12px;padding-block:8px}nav{order:3;width:100%;margin:0 -12px}header .btn{margin-left:auto}}
+
+/* hero */
+.hero{background:var(--fir);color:var(--on)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero .kicker{color:var(--sun)}
+.hero .lead{color:#c7d3cd}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .ghost{color:var(--on)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);font-size:15px;color:#c7d3cd}
+.facts b{display:block;color:var(--on);font-size:17px}
+.plan{background:var(--fir2);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:clamp(16px,2.5vw,28px);box-shadow:0 30px 60px -20px rgba(0,0,0,.5)}
+.plan svg{width:100%;height:auto;display:block}
+.plan .cap{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#9fb3aa;margin-bottom:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:48px}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.svc .ic{width:48px;height:48px;border-radius:12px;background:var(--fir);display:grid;place-items:center;color:var(--sun)}
+.svc p{color:var(--mute);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+
+/* local */
+.local{background:var(--panel);border-block:1px solid var(--line)}
+.era{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0;margin-top:48px;border-top:2px solid var(--ink)}
+.era div{padding:28px 28px 8px 0}
+.era div+div{padding-left:28px;border-left:1px solid var(--line)}
+@media(max-width:900px){.era div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.era small{display:inline-block;font-size:14px;font-weight:700;background:var(--sun);color:#14241f;padding:3px 10px;border-radius:6px;margin-bottom:16px}
+.era p{color:var(--mute);margin-top:10px;font-size:16px}
+
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px;margin-top:48px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ph{position:relative;border-radius:14px;overflow:hidden;background:
+ linear-gradient(135deg,color-mix(in srgb,var(--fir) 14%,var(--bg)),color-mix(in srgb,var(--fir) 28%,var(--bg)));
+ display:grid;place-items:center;color:var(--mute);aspect-ratio:4/3;margin:0}
+.ph.big{grid-column:1/-1;aspect-ratio:16/11}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;font-weight:600;text-align:center;padding:8px}
+.proj h3{margin-top:18px}
+.proj p{color:var(--mute);font-size:16px;margin-top:6px}
+.note{font-size:14px;color:var(--mute);margin-top:28px}
+
+/* process */
+.process{background:var(--fir);color:var(--on)}
+.process .kicker{color:var(--sun)}
+.steps{list-style:none;padding:0;margin:56px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{position:relative;padding-top:28px;border-top:2px solid rgba(255,255,255,.2)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:-22px;left:0;width:42px;height:42px;border-radius:50%;background:var(--sun);color:#14241f;font-weight:800;display:grid;place-items:center;font-size:18px}
+.steps h3{margin:12px 0 8px}
+.steps p{color:#c7d3cd;font-size:16px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));row-gap:48px}}
+
+/* areas */
+.areas .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(32px,5vw,72px);align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:12px 18px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-weight:600;font-size:16px}
+.chips span.out{background:transparent;border-style:dashed}
+@media(max-width:860px){.areas .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--sun);color:#14241f}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.contact .lead{color:#3c3a2a}
+.card{background:#14241f;color:var(--on);border-radius:20px;padding:clamp(24px,3vw,36px);display:grid;gap:22px}
+.card div{display:grid;gap:2px}
+.card small{font-size:14px;color:#9fb3aa}
+.card a,.card b{font-size:clamp(19px,2.2vw,24px);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.card a:hover{text-decoration:underline;text-decoration-color:var(--sun)}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+
+footer{background:#0c1a16;color:#9fb3aa;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px max(5vw,16px)}
+footer b{color:var(--on)}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="bar">
+  <a class="logo" href="#top" aria-label="Home renovation Vancouver BC, home">
+   <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f2c94c"/><path d="M8 16.5 16 9l8 7.5V24h-5.5v-5h-5v5H8z" fill="#15302a"/></svg>
+   Home renovation Vancouver BC
+  </a>
+  <nav aria-label="Main">
+   <a href="#services">Services</a><a href="#local">Vancouver houses</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#areas">Areas</a><a class="m" href="#contact">Contact</a>
+  </nav>
+  <a class="btn sun" href="#contact">Call or email us</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero band">
+ <div class="wrap">
+  <div>
+   <p class="kicker">Home renovation in Vancouver, BC</p>
+   <h1>Renovations built for Vancouver's wet coast.</h1>
+   <p class="lead">Kitchens, bathrooms, basement suites and whole-home renovations across Vancouver and nearby. We plan around the permit desk, the weather and whatever turns up behind the plaster.</p>
+   <div class="cta">
+    <a class="btn sun" href="#contact">Call or email us</a>
+    <a class="btn ghost" href="#services">See what we renovate</a>
+   </div>
+   <div class="facts">
+    <span><b>604-440-8679</b>Call us</span>
+    <span><b>Mon to Fri, 10 am to 4 pm</b>Office hours</span>
+    <span><b>Taking enquiries</b>Status</span>
+   </div>
+  </div>
+  <figure class="plan" style="margin:0">
+   <div class="cap"><span>Sheet A-101</span><span>Main floor, example layout</span></div>
+   <svg viewBox="0 0 520 400" role="img" aria-label="Example main floor plan with kitchen, pantry, bath, dining, living, entry and bedroom">
+    <defs>
+     <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#f2c94c" stroke-opacity=".35" stroke-width="3"/></pattern>
+     <pattern id="gridp" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+    </defs>
+    <rect width="520" height="400" fill="url(#gridp)"/>
+    <!-- kitchen highlighted as the work area -->
+    <rect x="20" y="20" width="220" height="150" fill="url(#hatch)"/>
+    <rect x="20" y="20" width="220" height="150" fill="#f2c94c" fill-opacity=".08"/>
+    <!-- cabinets -->
+    <rect x="28" y="28" width="204" height="22" fill="none" stroke="#f2c94c" stroke-width="1.5"/>
+    <rect x="124" y="112" width="90" height="30" rx="3" fill="none" stroke="#f2c94c" stroke-width="1.5"/>
+    <!-- dining table -->
+    <rect x="112" y="226" width="84" height="48" rx="6" fill="none" stroke="#cfe0d8" stroke-opacity=".6" stroke-width="1.5"/>
+    <g fill="none" stroke="#cfe0d8" stroke-opacity=".6" stroke-width="1.5"><circle cx="134" cy="216" r="6"/><circle cx="174" cy="216" r="6"/><circle cx="134" cy="284" r="6"/><circle cx="174" cy="284" r="6"/></g>
+    <!-- sofa -->
+    <path d="M262 300h110v24H262z M262 276h18v48h-18z M354 276h18v48h-18z" fill="none" stroke="#cfe0d8" stroke-opacity=".6" stroke-width="1.5"/>
+    <!-- tub + vanity -->
+    <rect x="420" y="30" width="70" height="34" rx="10" fill="none" stroke="#cfe0d8" stroke-opacity=".6" stroke-width="1.5"/>
+    <circle cx="482" cy="135" r="9" fill="none" stroke="#cfe0d8" stroke-opacity=".6" stroke-width="1.5"/>
+    <!-- bed -->
+    <rect x="300" y="200" width="70" height="56" rx="4" fill="none" stroke="#cfe0d8" stroke-opacity=".6" stroke-width="1.5" transform="translate(110 0)"/>
+    <!-- walls -->
+    <g fill="none" stroke="#eef3ef" stroke-width="5" stroke-linecap="square">
+     <path d="M20 20H500V380H20Z"/>
+     <path d="M240 20V100 M240 140V170 M20 170H200 M240 170H330"/>
+     <path d="M330 20V170 M330 170H360 M400 170H500 M410 20V170"/>
+     <path d="M20 300H100 M140 300H180 M180 300V380"/>
+     <path d="M250 170V180 M250 220V380 M380 170V380"/>
+    </g>
+    <!-- door swings -->
+    <g fill="none" stroke="#eef3ef" stroke-opacity=".5" stroke-width="1.2">
+     <path d="M100 300A40 40 0 0 1 140 340 M100 300V340"/>
+     <path d="M360 170A40 40 0 0 0 400 210 M400 170V210"/>
+    </g>
+    <!-- labels -->
+    <g font-family="Schibsted Grotesk,system-ui,sans-serif" fill="#eef3ef">
+     <text x="36" y="76" font-size="15" font-weight="700" fill="#f2c94c">Kitchen</text>
+     <text x="36" y="94" font-size="11" fill="#f2c94c" fill-opacity=".85">12′-6″ × 14′-0″ · new layout</text>
+     <text x="254" y="76" font-size="14" font-weight="700">Pantry</text>
+     <text x="254" y="93" font-size="11" fill-opacity=".7">4′-0″ × 6′-0″</text>
+     <text x="420" y="94" font-size="14" font-weight="700">Bath</text>
+     <text x="420" y="111" font-size="11" fill-opacity=".7">8′-0″ × 9′-6″</text>
+     <text x="36" y="200" font-size="14" font-weight="700">Dining</text>
+     <text x="36" y="216" font-size="11" fill-opacity=".7">11′-0″ × 10′-6″</text>
+     <text x="266" y="200" font-size="14" font-weight="700">Living</text>
+     <text x="266" y="216" font-size="11" fill-opacity=".7">15′-0″ × 13′-0″</text>
+     <text x="36" y="334" font-size="14" font-weight="700">Entry</text>
+     <text x="36" y="350" font-size="11" fill-opacity=".7">7′-0″ × 8′-0″</text>
+     <text x="394" y="290" font-size="14" font-weight="700">Bedroom</text>
+     <text x="394" y="306" font-size="11" fill-opacity=".7">12′-0″ × 11′-6″</text>
+    </g>
+   </svg>
+   <div class="cap" style="margin:14px 0 0"><span style="display:flex;align-items:center;gap:8px"><i style="width:14px;height:14px;border-radius:3px;background:url(&quot;data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Cpath d='M0 6L6 0' stroke='%23f2c94c' stroke-width='2'/%3E%3C/svg%3E&quot;) #f2c94c33"></i>Work area</span><span>Your home · Vancouver, BC</span></div>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <p class="kicker">Services</p>
+  <h2>What we renovate</h2>
+  <p class="lead">Most jobs start as one room and turn out to involve the walls around it. We scope for that up front.</p>
+  <div class="grid3" id="svc"></div>
+ </div>
+</section>
+
+<section class="band local" id="local">
+ <div class="wrap">
+  <p class="kicker">Local knowledge</p>
+  <h2>What we plan for in Vancouver houses</h2>
+  <div class="era" id="era"></div>
+ </div>
+</section>
+
+<section class="band" id="projects">
+ <div class="wrap">
+  <p class="kicker">Projects</p>
+  <h2>Recent work</h2>
+  <div class="proj" id="proj"></div>
+  <p class="note">Photo spaces are placeholders until your project photos are added.</p>
+ </div>
+</section>
+
+<section class="band process" id="process">
+ <div class="wrap">
+  <p class="kicker">Process</p>
+  <h2>From first visit to final inspection</h2>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<section class="band areas" id="areas">
+ <div class="wrap">
+  <div>
+   <p class="kicker">Areas</p>
+   <h2>Where we work</h2>
+   <p class="lead">Across the City of Vancouver and the neighbouring municipalities. If your street is not listed, ask.</p>
+  </div>
+  <div class="chips" id="chips"></div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <p class="kicker" style="color:#3c3a2a">Contact</p>
+   <h2>Call or email us</h2>
+   <p class="lead">Tell us about your project and your neighbourhood. We will set up a walkthrough.</p>
+  </div>
+  <div class="card">
+   <div><small>Call</small><a href="tel:+16044408679">604-440-8679</a></div>
+   <div><small>Email</small><a href="mailto:mc.cartergeneralcontractor@gmail.com">mc.cartergeneralcontractor@gmail.com</a></div>
+   <div><small>Hours</small><b>Monday to Friday, 10 am to 4 pm</b></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap"><b>Home renovation Vancouver BC</b><span>© 2026 Home renovation Vancouver BC · Vancouver, British Columbia</span></div>
+</footer>
+
+<script>
+{
+const icon = {
+ kitchen:'<path d="M4 10h16v10H4zM4 10V6h16v4M9 14h6" />',
+ bath:'<path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5zM6 12V6a2 2 0 0 1 4 0" />',
+ base:'<path d="M3 11 12 4l9 7M5 10v10h14V10M3 16h18" />',
+ char:'<path d="M4 20V10l8-6 8 6v10zM10 20v-6h4v6M8 11h2M14 11h2" />',
+ add:'<path d="M3 20V11l6-5 6 5v9zM15 20h6v-7l-6-2M9 14v6" />',
+ ext:'<path d="M5 20V8l7-4 7 4v12M9 20v-7h6v7M3 8l9-5 9 5M12 8v2" />'
+};
+const svc = [
+ ['kitchen','Kitchens','Layout changes, new cabinetry, counters and lighting, with plumbing and electrical moved properly instead of worked around.',['Cabinets','Counters','Lighting','Plumbing moves']],
+ ['bath','Bathrooms','Full rebuilds and refreshes, with waterproofing and ventilation done as carefully as the tile you will see.',['Waterproofing','Fans','Tile','Vanities']],
+ ['base','Basements and suites','Turn a damp, low basement into usable rooms or a secondary suite where your zoning allows, starting with moisture, headroom and exits.',['Moisture','Headroom','Egress','Fire separation']],
+ ['char','Character homes','Pre-war houses and Vancouver Specials: updated wiring, insulation and layouts, with the original features you care about kept.',['Wiring','Insulation','Floors','Trim and millwork']],
+ ['add','Additions','Rear additions, second storeys and open-concept changes where walls are structural, with engineered drawings and permits handled.',['Beams','Foundations','Drawings','Permits']],
+ ['ext','Exterior and envelope','Windows, siding, decks and rot repair, detailed for a climate where rain gets into everything.',['Windows','Cladding','Flashing','Decks']]
+];
+document.getElementById('svc').innerHTML = svc.map(([k,t,d,tags]) =>
+ `<article class="svc"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${icon[k]}</svg></div><h3>${t}</h3><p>${d}</p><div class="tags">${tags.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('');
+
+const era = [
+ ['Built before 1940','Character homes','Expect old wiring in places, little or no wall insulation, aging drain lines and fir floors worth saving. We open a small area first and quote from what we see.'],
+ ['1960s to 1980s','Vancouver Specials','A raised main floor over a half-height basement makes a suite a natural fit, and ceiling height the tight spot. We check both before drawing anything.'],
+ ['Any age','Rain and rot','Flashing, window installation and ventilation decide how a house ages here. We detail them for months of rain, not for a dry day.']
+];
+document.getElementById('era').innerHTML = era.map(([a,t,d]) => `<div><small>${a}</small><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const cam = '<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>';
+const ph = (cls, label) => `<figure class="ph ${cls}"><span>${cam}${label}</span></figure>`;
+const proj = [
+ ['Tile and flooring','Large-format floor tile, stair edges and wall tile.'],
+ ['Decks','New deck framing, decking and stairs.'],
+ ['Basement renovation','Framing, insulation and drywall, from bare studs to finish.']
+];
+document.getElementById('proj').innerHTML = proj.map(([t,d]) =>
+ `<article><div class="shots">${ph('big',t+' photo')}${ph('','Detail photo')}${ph('','Detail photo')}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const steps = [
+ ['Walkthrough','We look at the house, ask how you use it and check what is visible behind the finishes.'],
+ ['Quote and plan','A written scope and price, with drawings where the work needs them.'],
+ ['Permits','We prepare and submit applications to the City of Vancouver or your municipality where the work requires them.'],
+ ['Build','One site lead, a shared schedule and photos of the work before it is closed up.'],
+ ['Handover','Inspections are booked and passed, then we walk the finished work with you and list anything left.']
+];
+document.getElementById('steps').innerHTML = steps.map(([t,d]) => `<li><h3>${t}</h3><p>${d}</p></li>`).join('');
+
+const city = ['Kitsilano','Mount Pleasant','Commercial Drive','Dunbar','Kerrisdale','Point Grey','Fairview','Hastings-Sunrise','Riley Park','Strathcona','Marpole','Kensington-Cedar Cottage'];
+const near = ['North Vancouver','Burnaby'];
+document.getElementById('chips').innerHTML = city.map(n=>`<span>${n}</span>`).join('') + near.map(n=>`<span class="out">${n}</span>`).join('');
+}
+</script>
+</body>
+</html>
